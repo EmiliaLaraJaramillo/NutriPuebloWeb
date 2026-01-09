@@ -1,0 +1,412 @@
+/* src/pages/Bienestar.css */
+
+.bienestar-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ============= HERO SECTION ============= */
+.bienestar-hero {
+  position: relative;
+  height: 60vh;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.bienestar-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.bienestar-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.bienestar-pill {
+  display: inline-block;
+  background: rgba(76, 175, 80, 0.9);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.bienestar-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.bienestar-subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.bienestar-flechas {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  z-index: 3;
+}
+
+.flecha {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.flecha:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+/* ============= MAIN SECTIONS ============= */
+.bienestar-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bienestar-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.bienestar-section h2::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #4CAF50;
+  margin: 10px auto 30px;
+  border-radius: 2px;
+}
+
+.bienestar-intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  line-height: 1.8;
+}
+
+/* ============= PLATO EQUILIBRADO ============= */
+.plato-equilibrado-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.plato-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #4CAF50;
+  transition: transform 0.3s ease;
+}
+
+.plato-card:hover {
+  transform: translateY(-5px);
+}
+
+.plato-header {
+  text-align: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.plato-header .icono {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.plato-header h3 {
+  color: #2c3e50;
+  margin: 10px 0 5px;
+  font-size: 1.8rem;
+}
+
+.plato-horario {
+  color: #7f8c8d;
+  font-style: italic;
+  margin: 0;
+}
+
+.plato-content h4 {
+  color: #27ae60;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.plato-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plato-content li {
+  margin-bottom: 12px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.plato-content li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.plato-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.mitad-verde, .cuarto-proteina, .cuarto-granos {
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.mitad-verde {
+  background: rgba(46, 204, 113, 0.15);
+  border-left: 4px solid #2ecc71;
+}
+
+.cuarto-proteina {
+  background: rgba(52, 152, 219, 0.15);
+  border-left: 4px solid #3498db;
+}
+
+.cuarto-granos {
+  background: rgba(241, 196, 15, 0.15);
+  border-left: 4px solid #f1c40f;
+}
+
+.consejo {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 0.95rem;
+  border-left: 4px solid #9b59b6;
+}
+
+/* ============= INFO CARDS ============= */
+.bienestar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.info-card {
+  border-radius: 15px;
+  padding: 30px;
+  color: white;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.danger-card {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.success-card {
+  background: linear-gradient(135deg, #27ae60, #219a52);
+}
+
+.protein-card {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.info-card .icono {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.info-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.card-content li {
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.card-content li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+}
+
+.consejo-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ============= CONSEJO FINAL ============= */
+.consejo-final {
+  background: linear-gradient(135deg, #1a5276, #154360);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contenedor-consejo {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.icono-grande {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.consejo-final h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.consejo-final p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.frase-destacada {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 40px;
+  border-left: 5px solid #f1c40f;
+}
+
+.frase-destacada p {
+  font-size: 1.4rem;
+  font-style: italic;
+  margin: 0;
+}
+
+/* ============= RESPONSIVE ============= */
+@media (max-width: 768px) {
+  .bienestar-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .bienestar-subtitle {
+    font-size: 1rem;
+  }
+  
+  .bienestar-section h2 {
+    font-size: 2rem;
+  }
+  
+  .plato-equilibrado-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .bienestar-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .consejo-final h2 {
+    font-size: 2rem;
+  }
+  
+  .frase-destacada p {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .bienestar-hero {
+    height: 50vh;
+    min-height: 300px;
+  }
+  
+  .bienestar-pill {
+    font-size: 0.8rem;
+    padding: 6px 15px;
+  }
+  
+  .plato-card,
+  .info-card {
+    padding: 20px 15px;
+  }
+  
+  .flecha {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}

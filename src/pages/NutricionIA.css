@@ -581,6 +581,7 @@
 }
 
 /* ===== LISTA DE COMPRAS Y NOTAS ===== */
+/* ===== LISTA DE COMPRAS Y NOTAS (solo notas ahora) ===== */
 .info-adicional {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -588,59 +589,15 @@
   margin-top: 40px;
 }
 
-@media (max-width: 768px) {
-  .info-adicional {
-    grid-template-columns: 1fr;
-  }
-}
-
-.lista-compras {
-  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
-  padding: 30px;
-  border-radius: 20px;
-  border-left: 6px solid #4CAF50;
-}
-
-.lista-compras h4 {
-  color: #2e7d32;
-  margin-bottom: 20px;
-  font-size: 1.4rem;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.compras-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.compra-tag {
-  background: white;
-  color: #2e7d32;
-  padding: 12px 20px;
-  border-radius: 25px;
-  border: 2px solid #a5d6a7;
-  font-size: 1rem;
-  font-weight: 500;
-  transition: all 0.3s ease;
-}
-
-.compra-tag:hover {
-  background: #2e7d32;
-  color: white;
-  transform: translateY(-3px);
-  box-shadow: 0 5px 15px rgba(46, 125, 50, 0.3);
-}
-
-/* Notas importantes */
+/* Notas importantes ocupa todo el ancho */
 .notas-importantes {
+  grid-column: 1 / -1;
   background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
   padding: 30px;
   border-radius: 20px;
   border-left: 6px solid #9C27B0;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .notas-importantes h4 {
@@ -674,6 +631,18 @@
   position: absolute;
   left: -15px;
 }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .info-adicional {
+    grid-template-columns: 1fr;
+  }
+
+  .notas-importantes {
+    padding: 24px;
+  }
+}
+
 
 /* ===== ERROR ===== */
 .error-container {

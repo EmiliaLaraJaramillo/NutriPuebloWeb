@@ -222,26 +222,7 @@ const NutricionIA = () => {
 
         {/* Información adicional */}
         <div className="info-adicional">
-          {/* Lista de compras */}
-          {menu.lista_compras_dia && (
-            <div className="lista-compras">
-              <h4>🛒 Lista de Compras del Día</h4>
-              <div className="compras-grid">
-                {Array.isArray(menu.lista_compras_dia) 
-                  ? menu.lista_compras_dia.map((item, idx) => (
-                      <div key={idx} className="compra-item">
-                        <span className="compra-check">✓</span>
-                        <span className="compra-nombre">{item}</span>
-                      </div>
-                    ))
-                  : <div className="compra-item">
-                      <span className="compra-check">✓</span>
-                      <span className="compra-nombre">{menu.lista_compras_dia}</span>
-                    </div>
-                }
-              </div>
-            </div>
-          )}
+          
 
           {/* Notas importantes */}
           {menu.notas_importantes && (

@@ -11,6 +11,43 @@
   --color-accent: #C08552;
   --color-hover: #E5A74B;
 }
+/* ========================== */
+/* LOGO NAVBAR NUTRIPUEBLO    */
+/* ========================== */
+
+.nutripueblo-brand {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+
+  /* 🔥 elimina el espacio raro */
+  margin: 0;
+  padding: 0;
+}
+
+.nutripueblo-logo {
+  width: 60px;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.nutripueblo-text {
+  font-size: 1rem;
+  color: var(--color-secondary);
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .nutripueblo-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .navbar-brand span {
+    font-size: 1.6rem;
+  }
+}
 
 /* ========================== */
 /* GLOBAL                     */

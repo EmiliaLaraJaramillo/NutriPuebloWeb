@@ -1,5 +1,6 @@
 // src/components/Navbar.jsx
 import { Link, useLocation } from "react-router-dom";
+
 import { useState } from "react";
 import "../App.css";
 
@@ -12,7 +13,15 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg sticky-top shadow-sm">
       <div className="container-fluid">
-        <Link className="navbar-brand fw-bold" to="/">NutriPueblo</Link>
+<Link className="navbar-brand nutripueblo-brand" to="/">
+  <img
+    src="/assets/logo/logo.png"
+    alt="NutriPueblo Logo"
+    className="nutripueblo-logo"
+  />
+  <span className="nutripueblo-text">NutriPueblo</span>
+</Link>
+
 
         <button
           className="navbar-toggler"
